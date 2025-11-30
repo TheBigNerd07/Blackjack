@@ -1,3 +1,13 @@
+/**
+ * @file blackjack.cpp
+ * @author Logan Fisher
+ * @brief Blackjack card game implementation in C++
+ * @version 0.1
+ * @date 2025-11-29
+ * 
+ * @copyright Copyright (c) 2025
+ * 
+ */
 #include <algorithm>
 #include <chrono>
 #include <cctype>
